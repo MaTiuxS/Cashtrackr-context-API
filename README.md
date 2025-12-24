@@ -1,73 +1,55 @@
-# React + TypeScript + Vite
+# 💰 Control de Gastos - React + TypeScript
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web para el **control y seguimiento de gastos**, desarrollada con **React** y **TypeScript**, utilizando **Context API** y **useReducer** para el manejo del estado global.  
+Incluye una interfaz moderna con **TailwindCSS** y componentes visuales para una mejor experiencia de usuario.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologías Utilizadas
 
-## React Compiler
+- ⚛️ **React**
+- 🟦 **TypeScript**
+- 🌐 **Context API**
+- 🔄 **useReducer**
+- 🎨 **TailwindCSS**
+- 📅 **react-calendar**
+- 👉 **react-swipeable-list**
+- 🔵 **react-circular-progressbar**
+- ⚡ **Vite**
+- 📦 **pnpm**
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+---
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ Funcionalidades
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- ✅ Agregar ingresos y gastos
+- ✅ Visualizar el total disponible
+- ✅ Seleccionar fechas con calendario
+- ✅ Deslizar elementos para editar o eliminar gastos
+- ✅ Visualización gráfica del progreso del presupuesto
+- ✅ Estado global centralizado con Context API
+- ✅ Tipado fuerte con TypeScript
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🧠 Manejo del Estado
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+El estado global se maneja utilizando:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **Context API** para compartir datos entre componentes
+- **useReducer** para una lógica de estado predecible y escalable
+- **Types** para definir acciones y estado de forma segura
+
+---
+
+## 🎨 Estilos
+
+La interfaz está diseñada con **TailwindCSS**, lo que permite:
+
+- Diseño responsive
+- Clases utilitarias
+- Código limpio y mantenible
+
